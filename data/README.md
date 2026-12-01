@@ -1,0 +1,9 @@
+# Data provenance
+
+The analysis input is a wide CSV derived from the MYCN technical dataset of Ruijter et al. (2013), DOI [10.1016/j.ymeth.2012.08.011](https://doi.org/10.1016/j.ymeth.2012.08.011). The public ZIP is pinned to [revision f9d2df4](https://github.com/ramiromagno/ruijter/tree/f9d2df42252cd6d46c9360091e0c9e04c6fc3ff9/data-raw). ZIP SHA-256 is `8e7ce7681a2b12ef73a90b021a29adf49601e10589068ca3723136f4ec0c6c75`. The input excludes all other sheets and datasets.
+
+The converter reads the sheet `94_replicates_4_dilutions_set` from `datasets/technical_datasets.xls`. Its output preserves the reaction identifier, original label, corrected copy count, numbered row-derived well ID, and fluorescence at cycles 1–45. The original labels 15, 150, 1,500 and 15,000 map to 15,000, 1,500, 150 and 15, respectively, affecting 94 wells per mapping. Eight no-template controls keep their identity. The [package documentation](https://rmagno.eu/ruijter/reference/ds_94_4.html) attributes this correction to correspondence with a senior author.
+
+We compared the resulting 17,280 well/cycle pairs against the archived package data object `data/ds_94_4.rda` (SHA-256 `9d1350d3e4808be22338d28ac702541688fc07948a1e02f20dc336316b1a50a6`). Corrected labels and replicate identifiers matched exactly. Fluorescence agreed within a relative and absolute tolerance of 1e-14. The package lists its distributed data under [CC BY 4.0](https://cran.r-project.org/package=ruijter). Credit goes to Ruijter and colleagues and to Ramiro Magno for the curated package. The CSV changes layout and carries the documented concentration correction.
+
+The workbook says rows represent reactions but provides no independent row-to-coordinate map for this plate. The package assigns A1–P24 in row order. We use these strings as stable analysis IDs and omit physical-position inference.

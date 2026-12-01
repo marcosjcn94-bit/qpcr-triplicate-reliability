@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please cite the archived software version when using these results.
+title: "When qPCR Triplicates Disagree: Does Dropping One Well Improve Accuracy?"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.24726623
+authors:
+  - given-names: Marcos
+    family-names: Cabral Netto
+    orcid: https://orcid.org/0009-0009-7286-4880
+license: MIT
+repository-code: https://github.com/marcosjcn94-bit/qpcr-triplicate-reliability
+keywords:
+  - qPCR
+  - assay quality control
+  - biostatistics
+  - reproducibility
