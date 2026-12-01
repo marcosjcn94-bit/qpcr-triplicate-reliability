@@ -3,7 +3,7 @@ name = "qpcr-triplicate-reliability"
 version = "1.0.0"
 description = "Within-plate performance of discordant qPCR triplicate rules"
 requires-python = ">=3.12,<3.13"
-dependencies = ["pandas==2.2.3", "xlrd==2.0.2", "matplotlib==3.10.3", "nbformat==5.10.4", "nbconvert==7.17.1", "ipykernel>=6,<8"]
+dependencies = ["pandas==2.2.3", "xlrd==2.0.2", "matplotlib==3.10.3", "nbformat==5.10.4", "nbconvert==7.17.2", "ipykernel>=6,<8"]
 
 [dependency-groups]
 dev = ["pytest==8.3.5"]
